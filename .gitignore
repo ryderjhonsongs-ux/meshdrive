@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Empaquetado temporal (dejamos dist/ afuera para subir el .whl)
+build/
+*.egg-info/
+.eggs/
+
+# Archivos internos de pruebas de MeshDrive
+.meshdrive/
+mesh_shared/
+mesh_nodo*/
+
+# Entornos y editores
+.venv/
+venv/
+.env
+.vscode/
+.idea/

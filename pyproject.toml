@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meshdrive"
+version = "1.00"
+description = "Motor ligero de almacenamiento distribuido P2P en red local para Python. Permite unir el espacio libre de múltiples dispositivos cercanos (teléfonos en Termux, laptops o PCs) sin internet ni servidores externos, sincronizando índices de archivos automáticamente y transfiriendo datos bajo demanda con gestión inteligente de caché"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = ["httpx", "rich"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[project.scripts]
+meshdrive = "meshdrive.cli:main"
+
